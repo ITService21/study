@@ -1,0 +1,13 @@
+{
+  "name": "strategy-design-pattern-node",
+  "version": "1.0.0",
+  "description": "Strategy Design Pattern in JavaScript / Node.js (class-based, functional, and an async payment service)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "payment": "node src/payment/paymentDemo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
