@@ -1,0 +1,13 @@
+{
+  "name": "observer-design-pattern-node",
+  "version": "1.0.0",
+  "description": "Observer Design Pattern in JavaScript / Node.js (class-based, and Node's EventEmitter)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "events": "node src/eventEmitter/stockEvents.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

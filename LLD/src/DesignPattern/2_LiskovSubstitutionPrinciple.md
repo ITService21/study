@@ -4,7 +4,7 @@
 **Channel (author of the video):** Concept && Coding - by Shrayansh
 **Playlist:** Low Level Design from Basics to Advanced (video number 4 in the playlist)
 **URL:** https://www.youtube.com/watch?v=129QkkXUHeQ
-**Related notes:** [1_SolidDesignPattern.md](1_SolidDesignPattern.md) (the overview video of all five SOLID principles), [StrategyDesignPattern](StrategyDesignPattern/README.md)
+**Related notes:** [1_SolidDesignPattern.md](1_SolidDesignPattern.md) (the overview video of all five SOLID principles), [StrategyDesignPattern](StrategyDesignPattern/UML-and-Design-Notes.md)
 
 > **Note about the transcript:** This video is members-only (channel membership tier "Unlock Tier-Advanced"), so a verbatim transcript could not be downloaded. The video description says it "covers both the Problem and the Solution" of LSP. These notes are rebuilt from the lecture's standard content (the Vehicle → Motorcycle / Car / Bicycle problem, the `hasEngine()` NullPointerException, and the `EngineVehicle` solution). The formal LSP rules in Part 4 are added for interview depth. Watch the video once and correct anything that differs.
 

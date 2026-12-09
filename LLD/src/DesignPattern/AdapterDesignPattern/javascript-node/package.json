@@ -1,0 +1,13 @@
+{
+  "name": "adapter-design-pattern-node",
+  "version": "1.0.0",
+  "description": "Adapter Design Pattern in JavaScript / Node.js (class-based, functional, and a payment gateway adapter service)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "payment": "node src/payment/paymentDemo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "proxy-design-pattern-node",
+  "version": "1.0.0",
+  "description": "Proxy Design Pattern in JavaScript / Node.js (protection, caching and virtual proxies, and the ES6 Proxy object)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "es6": "node src/es6Proxy/es6ProxyDemo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
