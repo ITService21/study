@@ -1,0 +1,13 @@
+{
+  "name": "builder-design-pattern-node",
+  "version": "1.0.0",
+  "description": "Builder Design Pattern in JavaScript / Node.js (class-based with a director, functional options object, and a SQL query builder)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "query": "node src/queryBuilder/queryDemo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
