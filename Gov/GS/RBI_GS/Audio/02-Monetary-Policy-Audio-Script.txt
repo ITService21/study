@@ -1,0 +1,566 @@
+=== Part 1
+नमस्ते दोस्तों! RBI Grade B की तैयारी में आपका स्वागत है। ये है Chapter 2, Monetary Policy, Inflation और Money Supply. और आज हम इसे रटेंगे नहीं, एक कहानी की तरह समझेंगे। तो आराम से बैठिए, और सुनिए।
+
+
+
+पहले एक छोटी सी कहानी। मान लीजिए हमारे देश की economy एक बहुत बड़ी गाड़ी है। इस गाड़ी में दो पैडल हैं। एक accelerator, जो growth बढ़ाता है। और एक brake, जो महंगाई यानी inflation को काबू में रखता है। इस गाड़ी का ड्राइवर कौन है? Money के मामले में ड्राइवर है, Reserve Bank of India, यानी RBI. और जो तरीका RBI इस्तेमाल करता है, पैसे की मात्रा, interest rate और credit को कंट्रोल करने के लिए, उसी को कहते हैं Monetary Policy.
+
+
+
+अब याद रखिए, सरकार के पास भी एक policy होती है, जिसे कहते हैं Fiscal Policy. Fiscal policy मतलब सरकार का tax लगाना और खर्च करना, ये Finance Ministry देखती है। और Monetary policy मतलब पैसे और interest rate का खेल, ये RBI देखता है। Exam में ये confusion डालते हैं, तो ध्यान रखना।
+
+
+
+अब सबसे important line। RBI Act 1934 की Preamble, जो 2016 में बदली गई, कहती है कि monetary policy का primary objective है, price stability बनाए रखना, growth के objective को ध्यान में रखते हुए। In English, "to maintain price stability while keeping in mind the objective of growth". ये line एकदम याद कर लीजिए।
+
+
+
+तो monetary policy के objectives क्या हैं? पहला और सबसे बड़ा, Price stability, यानी महंगाई काबू में। दूसरा, growth और employment को support करना। तीसरा, financial stability. चौथा, exchange rate stability. पर ध्यान दीजिए, RBI rupee का कोई fixed level target नहीं करता, वो सिर्फ ज़्यादा उतार चढ़ाव यानी volatility को कंट्रोल करता है। और पाँचवाँ, productive sectors तक पर्याप्त credit पहुँचाना।
+
+
+
+अब बात करते हैं RBI के mood की, जिसे कहते हैं stance. Stance बताता है कि RBI आगे क्या करने वाला है।
+
+Accommodative stance का मतलब, RBI growth के लिए rate घटाने और पैसा डालने को तैयार है। Neutral stance का मतलब, data देखकर rate ऊपर भी जा सकता है, नीचे भी। Calibrated tightening का मतलब, अब rate cut नहीं होगा, अगला कदम या तो hike होगा या pause. ये stance October 2018 में था, और अब फिर से October 2026 से चल रहा है। Withdrawal of accommodation, ये 2022 से 2024 तक था, यानी extra पैसा धीरे धीरे वापस लेना। और Hawkish मतलब महंगाई से लड़ने के मूड में, Dovish मतलब growth को support करने के मूड में।
+
+
+
+अब हमारी गाड़ी वाली कहानी पर वापस आते हैं। जब RBI accelerator दबाता है, उसे कहते हैं Expansionary policy, या cheap money. इसमें RBI repo rate घटाता है, CRR या SLR घटाता है, और बाज़ार से government securities खरीदता है, जिसे कहते हैं OMO purchase. नतीजा, ज़्यादा पैसा, कम interest rate.
+
+और जब RBI brake दबाता है, उसे कहते हैं Contractionary policy, या dear money. इसमें repo बढ़ाओ, CRR बढ़ाओ, और government securities बेचो, यानी OMO sale. नतीजा, कम पैसा, ज़्यादा interest rate.
+
+
+
+अब आते हैं RBI के औज़ारों पर, यानी Instruments of monetary policy. ये exam में 2016, 2024 और 2025 में पूछा जा चुका है। औज़ार दो तरह के होते हैं।
+
+पहले, Quantitative tools, जिन्हें general tools भी कहते हैं। ये पूरी economy में पैसे की कुल मात्रा पर असर डालते हैं। इनमें आते हैं, Repo, reverse repo, SDF और MSF, जो मिलकर LAF बनाते हैं। फिर Bank Rate. फिर CRR और SLR. फिर Open Market Operations यानी OMO. और Market Stabilisation Scheme यानी MSS, और forex swaps.
+
+दूसरे, Qualitative tools, जिन्हें selective tools कहते हैं। ये पैसे की मात्रा नहीं, बल्कि credit की दिशा तय करते हैं, कि पैसा किस sector में जाए। इनमें आते हैं, Margin requirements, यानी सामान या securities के बदले loan पर margin. Credit rationing, यानी कुछ sectors के लिए credit की limit. Moral suasion, यानी RBI बैंकों को प्यार से समझाता है, meetings और letters के ज़रिए। Consumer credit का regulation. Direct action, यानी गलती करने वाले बैंक पर penalty. और sensitive commodities पर selective credit control.
+
+
+
+अब चार exam traps, ध्यान से सुनिए।
+एक, Exchange rate, monetary policy का instrument नहीं है। ये एक outcome है। ये 2024 में पूछा गया।
+दो, Credit rationing quantitative tool नहीं है, ये qualitative है। ये 2025 में पूछा गया।
+तीन, कृषि commodities के बदले advances पर margin requirement, general credit control नहीं है, ये selective है। ये 2016 में पूछा गया।
+और चार, SLR एक reserve ratio है, policy rate नहीं। Policy rates हैं, repo, reverse repo, SDF, MSF और bank rate. ये 2021 में पूछा गया।
+
+
+
+चलिए अब देखते हैं कि आज, यानी December 2026 में, हमारी गाड़ी के meter पर क्या दिख रहा है। 64th MPC meeting, 2 से 4 December 2026 के बाद,
+
+Policy repo rate है 6 प्रतिशत. December में 50 basis points बढ़ाया गया, पहले 5.5 प्रतिशत था।
+Standing Deposit Facility, यानी SDF, है 5.75 प्रतिशत. ये corridor का floor है, यानी repo से 25 basis points नीचे।
+Marginal Standing Facility, यानी MSF, है 6.25 प्रतिशत. ये corridor की ceiling है, repo से 25 basis points ऊपर।
+Bank Rate भी 6.25 प्रतिशत, क्योंकि February 2012 से bank rate हमेशा MSF के बराबर रहता है।
+Fixed rate reverse repo, 3.35 प्रतिशत, May 2020 से बदला नहीं, और अब ज़्यादा use भी नहीं होता।
+CRR है 3 प्रतिशत, NDTL का। ये September से November 2025 के बीच, चार बार 25-25 basis points करके, कुल 100 basis points घटाया गया।
+SLR है 18 प्रतिशत, April 2020 से वही है।
+MPC का stance है Calibrated tightening, October 2026 से।
+Inflation target है 4 प्रतिशत CPI, band 2 से 6 प्रतिशत. ये 1 April 2026 से 31 March 2031 तक के लिए renew हुआ है।
+October 2026 में CPI inflation 6.1 प्रतिशत रही, जो लगभग दो साल में पहली बार 6 प्रतिशत की ऊपरी limit के पार गई।
+RBI का projection, साल 2026-27 के लिए, GDP growth 7.5 प्रतिशत, और CPI inflation 5.3 प्रतिशत.
+और अगली MPC meeting है 3 से 5 February 2027.
+
+
+
+एक छोटी सी बात और। Corridor की चौड़ाई, यानी MSF माइनस SDF, होती है 50 basis points. और repo rate बिल्कुल बीच में बैठता है। एक आसान trick, repo 6, नीचे SDF पौने 6, ऊपर MSF सवा 6.
+
+
+
+तो दोस्तों, Part 1 यहीं खत्म होता है। अगले Part में हम सुनेंगे, inflation targeting की पूरी कहानी, और Monetary Policy Committee यानी MPC के बारे में। मिलते हैं Part 2 में।
+=== Part 2
+नमस्ते दोस्तों, Part 2 में आपका स्वागत है। आज की कहानी है, Flexible Inflation Targeting और Monetary Policy Committee की।
+
+
+
+एक सवाल सोचिए। अगर गाड़ी के ड्राइवर को ये ही न पता हो कि उसे किस speed पर चलना है, तो वो गाड़ी कैसे चलाएगा? RBI के साथ भी यही था। पहले RBI के पास कोई एक साफ target नहीं था। तो चलिए इसकी journey देखते हैं।
+
+1985 में, Sukhamoy Chakravarty Committee आई। उसने कहा, monetary targeting करो, यानी M3 यानी broad money की growth को target करो।
+
+1998 में, RBI ने अपनाया Multiple indicator approach. यानी एक नहीं, बहुत सारे variables पर नज़र रखो।
+
+फिर आया असली मोड़। January 2014 में, Urjit Patel Committee की report आई। इस committee का पूरा नाम था, Expert Committee to Revise and Strengthen the Monetary Policy Framework. इसने कहा, CPI Combined को nominal anchor बनाओ, यानी retail inflation को main measure बनाओ। Target रखो 4 प्रतिशत, plus minus 2 प्रतिशत. एक 5 member की MPC बनाओ। और glide path दिया, January 2015 तक 8 प्रतिशत, और January 2016 तक 6 प्रतिशत.
+
+20 February 2015 को, सरकार और RBI के बीच Monetary Policy Framework Agreement sign हुआ।
+
+May 2016 में, Finance Act 2016 के ज़रिए RBI Act में बदलाव हुआ, और Flexible Inflation Targeting को कानूनी दर्जा मिला। RBI Act में Chapter 3 F जोड़ा गया, Sections 45 Z से 45 Z O तक।
+
+5 August 2016 को target notify हुआ, 4 प्रतिशत CPI, ऊपर की limit 6, नीचे की limit 2. ये 5 August 2016 से 31 March 2021 तक के लिए था।
+
+29 September 2016 को पहली MPC बनी, और उसकी पहली meeting 3 और 4 October 2016 को हुई, तब Governor थे Urjit Patel.
+
+31 March 2021 को पहला review हुआ, और target वही रखा गया, 1 April 2021 से 31 March 2026 तक।
+
+August 2025 में RBI ने एक discussion paper निकाला, जिसमें सवाल थे, headline CPI को target करें या core CPI को? क्या 4 प्रतिशत अब भी सही है? क्या plus minus 2 का band सही है?
+
+और फिर 25 March 2026 को दूसरा review हुआ, और सरकार ने notify किया, target वही रहेगा, 4 प्रतिशत, band 2 से 6, अब 1 April 2026 से 31 March 2031 तक। ये बहुत important है।
+
+
+
+एक मज़ेदार बात। Urjit Patel Committee ने MPC के लिए 5 members कहे थे, पर कानून ने आखिर में 6 members रखे। Exam में ये trap बन सकता है।
+
+
+
+अब कानून की धाराएँ, यानी RBI Act 1934 के key sections. ये बहुत पूछे जाते हैं।
+
+Section 45 Z A. केंद्र सरकार, RBI से सलाह करके, हर 5 साल में एक बार inflation target तय करती है, और उसे Official Gazette में notify करती है। ध्यान रखिए, target सरकार तय करती है, RBI नहीं।
+
+Section 45 Z B. Monetary Policy Committee का गठन।
+
+Section 45 Z I. Meetings, साल में कम से कम 4, quorum और voting.
+
+Section 45 Z L. RBI, MPC की meeting के minutes, meeting के 14वें दिन publish करता है।
+
+Section 45 Z M. RBI हर 6 महीने में एक Monetary Policy Report यानी MPR publish करता है।
+
+और Section 45 Z N. अगर target fail हो जाए, तो RBI को सरकार को report भेजनी होती है।
+
+
+
+तो failure किसे कहते हैं? ये 2023 में पूछा गया था। अगर average CPI inflation, लगातार तीन quarters तक, 6 प्रतिशत से ज़्यादा रहे, या 2 प्रतिशत से कम रहे, तो इसे failure माना जाता है। तब RBI को सरकार को report भेजनी होती है, जिसमें तीन बातें होती हैं। एक, fail क्यों हुए। दो, अब क्या कदम उठाएंगे। और तीन, inflation कितने समय में target पर वापस आएगी।
+
+अब तक सिर्फ एक बार failure हुआ है, January से September 2022, जब लगातार तीन quarters inflation 6 के ऊपर रही। RBI ने ये report November 2022 में भेजी, और इसके लिए 3 November 2022 को एक special MPC meeting हुई।
+
+और 2026-27 के लिए एक note. October 2026 में CPI 6.1 प्रतिशत हो गई, यानी 6 के पार। पर failure के लिए 3 quarters का average चाहिए, एक महीना काफी नहीं। तो अभी failure नहीं है।
+
+
+
+अब ये Flexible क्यों कहलाता है? क्योंकि RBI inflation को 2 से 6 के बीच घूमने दे सकता है, और साथ में growth को भी देख सकता है। अगर Strict targeting होती, तो सिर्फ 4 प्रतिशत के point पर नज़र होती।
+
+
+
+अब मिलते हैं उस टीम से जो repo rate तय करती है। Monetary Policy Committee, यानी MPC.
+
+इसकी composition 2022 में पूछी गई थी। MPC में 6 members होते हैं। 3 RBI से, और 3 केंद्र सरकार द्वारा नियुक्त।
+
+पहले, Governor, जो ex officio Chairperson होते हैं।
+दूसरे, monetary policy के in charge Deputy Governor.
+तीसरे, RBI का एक officer, जिसे RBI का Central Board nominate करता है।
+और चौथे, पाँचवें, छठे, तीन external members, जिन्हें सरकार नियुक्त करती है, एक Search cum Selection Committee की सिफारिश पर, जिसके head होते हैं Cabinet Secretary.
+
+External members का term होता है 4 साल, और इन्हें दोबारा नियुक्त नहीं किया जा सकता। ये economics, banking, finance या monetary policy के experts होने चाहिए।
+
+
+
+December 2026 में MPC के members कौन हैं?
+Sanjay Malhotra, Governor, 26th Governor, 11 December 2024 से। ये Chair हैं।
+Dr. Poonam Gupta, monetary policy की in charge Deputy Governor, April 2025 से।
+Indranil Bhattacharyya, RBI के Executive Director, जिन्हें Central Board ने nominate किया।
+और तीन external members. Prof. Ram Singh, Director, Delhi School of Economics. Dr. Saugata Bhattacharya, economist. और Dr. Nagesh Kumar, Director और Chief Executive, ISID, New Delhi.
+ये तीनों external members October 2024 में 4 साल के लिए आए, यानी October 2028 तक।
+
+
+
+अब MPC काम कैसे करती है?
+Quorum है 4 members. इनमें कम से कम 2 RBI से होने चाहिए, और उनमें एक Governor होने चाहिए, या उनकी गैर मौजूदगी में MPC वाले Deputy Governor.
+हर member का 1 vote होता है, फैसला majority से होता है। और अगर tie हो जाए, यानी 3-3, तो Governor के पास second यानी casting vote होता है।
+कानून कहता है साल में कम से कम 4 meetings, पर असल में 6 meetings होती हैं, यानी हर दो महीने में एक।
+हर meeting के बाद resolution आता है, 14वें दिन minutes आते हैं, और हर member का vote और उसका written statement भी publish होता है।
+
+और एक बहुत important बात। MPC सिर्फ policy repo rate और stance तय करती है। CRR, SLR और liquidity tools RBI तय करता है, MPC नहीं। उसी दिन RBI एक Statement on Developmental and Regulatory Policies भी निकालता है, जिस पर MPC का कोई role नहीं होता। जैसे August 2024 में, tax payment के लिए UPI limit 1 लाख से बढ़ाकर 5 लाख रुपये की गई, ये 2024 में पूछा गया था।
+
+
+
+अब सुनिए 2025 की कहानी। 2025 cuts का साल था। Repo में कुल 125 basis points की कटौती, और CRR में 100 basis points की कटौती।
+
+53rd meeting, 5 से 7 February 2025. 25 basis points की cut, repo 6.25 प्रतिशत. Stance neutral. फैसला unanimous. ये Malhotra की पहली MPC थी, और May 2020 के बाद पहली cut.
+
+54th meeting, 7 से 9 April 2025. फिर 25 की cut, repo 6 प्रतिशत. Stance बदलकर accommodative. Unanimous.
+
+55th meeting, 4 से 6 June 2025. Jumbo cut, 50 basis points, repo 5.5 प्रतिशत. Stance फिर neutral. Vote 5 और 1, Saugata Bhattacharya सिर्फ 25 की cut चाहते थे। और इसी meeting में CRR 100 basis points घटाकर 3 प्रतिशत किया गया, चार किश्तों में, 6 September, 4 October, 1 November और 29 November 2025.
+
+56th meeting, August 2025, hold, 5.5 पर।
+57th meeting, September October 2025, फिर hold. Prof. Ram Singh चाहते थे stance accommodative हो।
+58th meeting, 3 से 5 December 2025. 25 की cut, repo 5.25 प्रतिशत. साथ में 1 लाख करोड़ रुपये की OMO purchase, और 5 billion dollar का, 3 साल का USD INR buy sell swap.
+
+क्यों इतनी cuts? क्योंकि 2025 में CPI बहुत नीचे चली गई थी। October 2025 में तो 2012 base series का record low आया।
+
+
+
+अब 2026 की कहानी, जहाँ कहानी में twist आता है। पहले hold, फिर tightening, कुल 75 basis points ऊपर।
+
+59th meeting, February 2026, hold, 5.25 पर।
+60th meeting, April 2026, hold. पर MPC ने चेतावनी दी, West Asia में conflict, Strait of Hormuz में supply shock, और energy prices ऊँचे।
+61st, June 2026, hold.
+62nd, August 2026, hold. June 2026 में CPI 4.4 प्रतिशत आई, 16 महीने 4 से नीचे रहने के बाद।
+और फिर twist. 63rd meeting, 5 से 7 October 2026. 25 basis points का hike, repo 5.5 प्रतिशत. Stance बदलकर calibrated tightening. Rate पर फैसला unanimous, पर stance पर vote 4 और 2, Nagesh Kumar और Ram Singh neutral चाहते थे। ये February 2023 के बाद पहला hike था।
+64th meeting, 2 से 4 December 2026. 50 basis points का hike, repo 6 प्रतिशत. Vote 5 और 1, Nagesh Kumar सिर्फ 25 चाहते थे।
+
+
+
+तो repo rate का पूरा रास्ता एक साँस में याद कीजिए।
+6.5, February 2023 से January 2025 तक।
+फिर 6.25, February 25 में।
+फिर 6, April 25 में।
+फिर 5.5, June 25 में।
+फिर 5.25, December 25 में।
+फिर February से August 2026 तक hold.
+फिर 5.5, October 26 में।
+और फिर 6, December 26 में।
+
+
+
+और कुछ पुराना इतिहास, जो exam में बार बार आता है।
+August 2018 में hike, repo 6.5 प्रतिशत. 2018 के paper में पूछा गया था, current repo rate क्या है, जवाब 6.5.
+February से October 2019 तक 5 cuts, कुल 135 basis points, repo 5.15 प्रतिशत. August 2019 में एक अजीब सी cut थी, 35 basis points की।
+27 March 2020 को, COVID की वजह से, बिना schedule के 75 basis points की cut, repo 4.4.
+22 May 2020 को फिर off cycle cut, 40 basis points, repo 4 प्रतिशत. ये 2022 में पूछा गया।
+4 May 2022 को off cycle hike, 40 basis points, repo 4.4, और CRR 50 basis points बढ़ाकर 4.5 प्रतिशत, जो 21 May 2022 से लागू हुआ। ये भी 2022 में पूछा गया।
+May 2022 से February 2023 तक कुल 250 basis points का hike, 4 से 6.5 तक। ये 2024 में पूछा गया।
+February 2023 से December 2024 तक, 11 meetings, repo 6.5 पर रुका रहा।
+और December 2024 में CRR 4.5 से घटाकर 4 प्रतिशत किया गया, दो किश्तों में।
+
+
+
+तो दोस्तों, Part 2 यहीं खत्म। अगले Part में हम समझेंगे policy rates, LAF corridor, और CRR और SLR. मिलते हैं Part 3 में।
+=== Part 3
+नमस्ते दोस्तों, Part 3 में स्वागत है। आज हम समझेंगे policy rates, LAF corridor, और CRR और SLR.
+
+
+
+एक कहानी से शुरू करते हैं। मान लीजिए शहर में एक बड़ा बैंक है, जिसका नाम है "शर्मा बैंक". शर्मा बैंक के पास रोज़ लोग पैसा जमा करते हैं, और रोज़ लोग loan लेते हैं। कभी शर्मा बैंक के पास पैसा कम पड़ जाता है, और कभी पैसा ज़्यादा हो जाता है। ऐसे में शर्मा बैंक किसके पास जाता है? बैंकों का बैंक, यानी RBI.
+
+
+
+जब शर्मा बैंक को पैसा कम पड़ता है, वो RBI से थोड़े दिनों के लिए उधार लेता है, और बदले में government securities गिरवी रखता है, इस वादे के साथ कि बाद में वापस खरीद लेगा। इसे कहते हैं repo, यानी repurchase agreement. और जिस rate पर RBI ये उधार देता है, वो है Repo Rate. ये RBI का main policy rate है। इसे LAF के तहत June 2000 में introduce किया गया। Repo की definition 2018 में पूछी गई थी।
+
+अब उल्टा सोचिए। जब शर्मा बैंक के पास पैसा ज़्यादा है, तो वो RBI के पास पार्क कर सकता है। पहले इसके लिए था Reverse Repo, जिसमें RBI collateral देकर बैंकों से पैसा लेता है। अब ये 3.35 प्रतिशत पर fixed है, और corridor का floor नहीं रहा।
+
+तो अब floor कौन है? SDF, यानी Standing Deposit Facility. ये 8 April 2022 को आई। इसमें बैंक अपना extra पैसा RBI के पास बिना collateral के रख सकते हैं। यही बड़ा फर्क है, reverse repo में RBI को collateral देना पड़ता था, SDF में कुछ नहीं। अब SDF ही corridor का floor है। इसकी कानूनी power Finance Act 2018 से मिली, जिसने RBI Act का Section 17 बदला। और ये idea पहली बार Urjit Patel Committee ने 2014 में दिया था।
+
+
+
+अब मान लीजिए रात को अचानक शर्मा बैंक को emergency में पैसा चाहिए, और कोई दूसरा बैंक उधार नहीं दे रहा। तब काम आता है MSF, यानी Marginal Standing Facility. ये May 2011 में आई। इसमें बैंक overnight, यानी एक रात के लिए, RBI से उधार ले सकता है, और ज़रूरत हो तो अपने SLR में से भी, NDTL के 2 प्रतिशत तक, securities इस्तेमाल कर सकता है। ये एक penal window है, यानी महंगी खिड़की, और corridor की ceiling है। 2018 के paper में इसे ऐसे पूछा गया था, वो window जिससे बैंक तब उधार लेते हैं जब inter bank liquidity सूख जाए।
+
+और आखिर में Bank Rate. ये RBI Act के Section 49 में है। ये वो standard rate है जिस पर RBI bills of exchange खरीदता या rediscount करता है। अब ये MSF के बराबर रहता है, और CRR या SLR में कमी पर penalty लगाने के काम आता है। LAF से पहले, bank rate ही main policy rate था, और इसे discount rate भी कहते थे।
+
+
+
+अब इस सबको एक सीढ़ी की तरह सोचिए। सबसे ऊपर MSF, repo plus 0.25, ये ceiling है, और bank rate भी यही। बीच में repo rate, policy rate. और नीचे SDF, repo minus 0.25, ये floor है। ये corridor April 2022 से है, और इसकी चौड़ाई 50 basis points है। COVID के समय corridor चौड़ा था, जब reverse repo, repo से 65 basis points नीचे था। SDF आने के बाद ये फिर 50 का हो गया।
+
+अब RBI इस corridor में किसको देखता है? इसे कहते हैं operating target, और वो है WACR, यानी Weighted Average Call Rate. ये बैंकों के बीच overnight, बिना collateral के उधार का rate है। RBI कोशिश करता है कि WACR, repo के आसपास रहे।
+
+
+
+अब LAF, यानी Liquidity Adjustment Facility. 2017 में पूछा गया था, LAF में L का मतलब क्या है? जवाब, Liquidity. LAF June 2000 में आई, Narasimham Committee 2 की 1998 की सलाह पर।
+
+LAF में क्या क्या आता है? Fixed rate repo, SDF, पहले reverse repo, variable rate repo यानी VRR, और variable rate reverse repo यानी VRRR के auctions, और MSF.
+
+February 2020 में Revised Liquidity Management Framework आया। इसमें main operation है 14 दिन का VRR या VRRR auction, और ज़रूरत हो तो fine tuning operations, overnight से 13 दिन तक।
+
+VRR में RBI auction के ज़रिए पैसा डालता है, और बैंक repo के बराबर या ऊपर rate bid करते हैं।
+VRRR में RBI auction से पैसा सोखता है, और बैंक repo के बराबर या नीचे, पर SDF से ऊपर, rate bid करते हैं।
+और LAF और money market का data RBI की website पर रोज़, यानी daily, publish होता है। ये 2025 में पूछा गया।
+
+
+
+एक छोटा पर important concept, जो 2022 में पूछा गया। Bond की कीमत और interest rate, यानी yield, उल्टी दिशा में चलते हैं। Rate बढ़ा, तो पुराने bonds की कीमत गिरी। इसलिए repo hike से आम तौर पर bond prices गिरते हैं, और RBI जब OMO में bonds खरीदता है, तो bond prices बढ़ते हैं, और yields घटती हैं। एक see saw की तरह सोचिए, एक ऊपर तो दूसरा नीचे।
+
+
+
+अब आते हैं दो बड़े reserve ratios पर, CRR और SLR. वापस शर्मा बैंक की कहानी में। शर्मा बैंक के पास जो भी deposits आते हैं, उनमें से कुछ हिस्सा उसे साइड में रखना पड़ता है, ताकि depositors सुरक्षित रहें। ये हिस्सा दो तरह से रखा जाता है।
+
+पहला, CRR, यानी Cash Reserve Ratio. ये RBI Act 1934 के Section 42 में है। ये हिस्सा बैंक को cash के रूप में RBI के पास रखना होता है। और इस पर RBI कोई interest नहीं देता। 2006 के amendment के बाद CRR की कोई floor या ceiling नहीं है, पहले ये 3 से 20 प्रतिशत के बीच होती थी। अभी CRR है 3 प्रतिशत, NDTL का, 29 November 2025 से।
+
+दूसरा, SLR, यानी Statutory Liquidity Ratio. ये Banking Regulation Act 1949 के Section 24 में है। ये हिस्सा बैंक अपने पास ही रखता है, liquid assets के रूप में, जैसे cash, gold, और unencumbered approved securities, जैसे government securities, T bills और state development loans. इस पर interest मिलता है, क्योंकि G secs पर ब्याज आता है। SLR की ceiling 40 प्रतिशत है, और 2007 के बाद कोई floor नहीं। अभी SLR है 18 प्रतिशत, 11 April 2020 से।
+
+दोनों का आधार है NDTL, यानी Net Demand and Time Liabilities.
+
+एक trick याद रखिए। CRR, C फॉर Cash, RBI के पास, Section 42 RBI Act. SLR, बैंक के पास, Section 24 BR Act.
+
+
+
+CRR कैसे maintain होता है? Fortnightly average के आधार पर, यानी 15 दिन का औसत। और रोज़ कम से कम 90 प्रतिशत रखना होता है। RBI ने 16 October 2026 से इस daily minimum को 99 प्रतिशत कर दिया था, volatility रोकने के लिए, और फिर 1 December 2026 से शुरू होने वाले fortnight से वापस 90 प्रतिशत कर दिया।
+और अगर CRR कम पड़ा, तो penal interest लगता है, Bank Rate plus 3 प्रतिशत, और अगर कमी जारी रही तो Bank Rate plus 5 प्रतिशत.
+
+
+
+अब CRR का इतिहास, जो बहुत पूछा जाता है।
+March 2020 में CRR 100 basis points घटाकर 3 प्रतिशत किया गया। 2021 के paper में पूछा गया था, current CRR क्या है, जवाब 3 प्रतिशत.
+March से May 2021 में फिर बढ़ाकर पहले 3.5, फिर 4.
+21 May 2022 को 4.5 प्रतिशत, 50 basis points बढ़ाकर, जो 4 May 2022 की off cycle meeting में announce हुआ था। ये 2022 में पूछा गया।
+December 2024 में 4 प्रतिशत, दो किश्तों में, 14 December और 28 December.
+और September से November 2025 में 3 प्रतिशत, चार किश्तों में, जिससे लगभग 2.5 लाख करोड़ रुपये की primary liquidity बाज़ार में आई।
+
+और SLR का इतिहास छोटा है। October 2017 में 19.5 प्रतिशत, ये 2018 में पूछा गया। फिर January 2019 में 19.25, और धीरे धीरे April 2020 में 18 प्रतिशत.
+
+
+
+तो दोस्तों, Part 3 खत्म। अगले Part में हम सुनेंगे बाकी liquidity tools, जैसे OMO, MSS, forex swaps, फिर Ways and Means Advances, और monetary policy का transmission. मिलते हैं Part 4 में।
+=== Part 4
+नमस्ते दोस्तों, Part 4 में आपका स्वागत है। आज हम बात करेंगे RBI के बाकी liquidity tools की, फिर Ways and Means Advances की, और फिर transmission की।
+
+
+
+Liquidity का मतलब है, system में कितना पैसा आसानी से घूम रहा है। RBI के पास liquidity बढ़ाने और घटाने के कई और औज़ार हैं।
+
+पहला, Open Market Operations, यानी OMO. सोचिए RBI एक बाज़ार में खड़ा है, जहाँ government securities, यानी G secs, बिकती हैं। जब RBI G secs खरीदता है, तो वो बदले में बैंकों को rupees देता है, यानी system में पैसा डालता है, liquidity inject होती है। जब RBI G secs बेचता है, तो बैंकों से rupees ले लेता है, यानी liquidity absorb होती है।
+Outright OMO permanent होता है, इससे durable liquidity आती है। जबकि repo temporary होता है।
+OMO के दो खास variants हैं। एक, Operation Twist, जिसमें RBI एक साथ long term G secs खरीदता है और short term G secs बेचता है। ये पहली बार December 2019 में हुआ। दूसरा, G SAP, यानी Government Securities Acquisition Programme, 2021 में। G SAP 1.0 था 1 लाख करोड़ का, और G SAP 2.0 था 1.2 लाख करोड़ का।
+और हाल में, December 2025 में, 1 लाख करोड़ रुपये की OMO purchase announce हुई।
+
+
+
+दूसरा, Market Stabilisation Scheme, यानी MSS. इसकी कहानी दिलचस्प है। 2004 के आसपास भारत में बहुत सारे dollars आ रहे थे। RBI उन dollars को खरीदता, तो बदले में बहुत सारे rupees system में चले जाते, और महंगाई बढ़ने का डर था। तो April 2004 में सरकार और RBI के बीच एक MoU हुआ, और MSS शुरू हुई।
+इसमें सरकार T bills और dated securities issue करती है, सिर्फ extra liquidity सोखने के लिए, यानी sterilise करने के लिए। ये पैसा एक अलग MSS account में रहता है, और सरकार इसे खर्च नहीं कर सकती।
+Demonetisation, यानी November 2016 के बाद, MSS फिर से इस्तेमाल हुई, और इसकी ceiling 6 लाख करोड़ रुपये कर दी गई।
+और sterilisation का मतलब है, RBI की forex खरीद से जो rupees system में आए, उनके असर को neutral करना, OMO sale, MSS, VRRR या swaps के ज़रिए।
+
+
+
+तीसरा, Forex swaps. Buy sell swap में, RBI आज dollars खरीदता है, यानी rupees देता है, liquidity डालता है, और वादा करता है कि बाद में dollars वापस बेच देगा। इससे swap की अवधि तक durable liquidity मिलती है। ये पहली बार March 2019 में हुआ, 5 billion dollars, 3 साल के लिए।
+Sell buy swap इसका उल्टा है, इससे rupee liquidity सोखी जाती है।
+2025 में कई buy sell swaps हुए, जैसे January 2025 में 5 billion, February 2025 में 10 billion, और December 2025 में 5 billion dollars.
+
+
+
+कुछ और terms जल्दी से।
+LTRO, यानी Long Term Repo Operations, 1 से 3 साल के लिए, repo rate पर, February 2020 में।
+TLTRO, यानी Targeted LTRO, जिसमें पैसा खास sectors या corporate bonds में ही जाना चाहिए, 2020 में।
+Special Liquidity Facility, जैसे April 2020 में mutual funds के लिए 50 हज़ार करोड़ रुपये की खिड़की।
+Standing facility का मतलब, जो बैंक अपनी मर्ज़ी से कभी भी इस्तेमाल कर सके, जैसे SDF और MSF.
+TREPS, यानी Tri party Repo Dealing and Settlement. ये collateral वाला tri party repo market है, CCIL चलाता है, और ये money market का सबसे बड़ा हिस्सा है।
+और call money. बैंकों के बीच overnight, बिना collateral का उधार, call money कहलाता है। 2 से 14 दिन का उधार notice money, और 15 दिन से 1 साल तक का term money. Call money में सिर्फ बैंक और primary dealers उधार ले या दे सकते हैं। 2023 में पूछा गया था कि scheduled commercial banks, small finance banks को छोड़कर, अपनी borrowing limit अपने board से तय करते हैं, prudential limits के अंदर।
+
+
+
+और liquidity से जुड़े कुछ शब्द।
+Systemic liquidity, यानी LAF के तहत पूरे banking system की RBI के साथ net position. अगर बैंक RBI के पास ज़्यादा पैसा पार्क कर रहे हैं, तो system surplus में है।
+Durable liquidity, यानी लंबे समय की liquidity, जो OMO, forex खरीद, CRR cut और swaps से आती है।
+Frictional liquidity, यानी थोड़े समय के बदलाव, जैसे tax भरने के समय पैसा बाहर जाना।
+Liquidity trap, ये Keynes का concept है, जब interest rate इतने नीचे हों कि और cut करने से भी खर्च न बढ़े।
+Primary liquidity, जो सीधे आती है, जैसे CRR cut से।
+और Tightness, यानी deficit liquidity, जब WACR, repo से ऊपर चला जाए।
+
+
+
+अब एक नई कहानी, Ways and Means Advances की। ये 2024 में पूछा गया था।
+सोचिए सरकार का एक महीने का हिसाब। Salary देनी है आज, पर tax का पैसा अगले हफ्ते आएगा। बीच में थोड़े दिन का gap है। इस gap को भरने के लिए सरकार RBI से जो temporary loan लेती है, उसे कहते हैं Ways and Means Advances, यानी WMA. ये deficit को finance करने का तरीका नहीं है, सिर्फ receipts और payments के mismatch को cover करने का तरीका है।
+इसकी कानूनी जड़ है RBI Act का Section 17, sub section 5. RBI केंद्र सरकार का banker है Section 20 के तहत, और राज्य सरकारों का Section 21 A के तहत, agreement से।
+केंद्र के लिए WMA 1 April 1997 को शुरू हुआ। इसने ad hoc treasury bills की जगह ली। September 1994 में automatic monetisation खत्म करने का agreement हुआ था, और 1997 में ये पूरी तरह खत्म हुआ।
+केंद्र की WMA limit हर छह महीने में, RBI और सरकार मिलकर तय करते हैं, हाल की limit लगभग 1.5 लाख करोड़ रुपये। जब limit का 75 प्रतिशत इस्तेमाल हो जाए, तो RBI नई market borrowing trigger कर सकता है।
+
+
+
+अब राज्य, RBI से तीन तरीकों से उधार लेते हैं, और ये बहुत important है।
+पहला, Special Drawing Facility, यानी SDF. ये राज्यों के G secs और T bills के निवेश के बदले मिलती है, और सबसे सस्ती है, repo minus 1 प्रतिशत.
+दूसरा, Ways and Means Advances, repo rate पर।
+तीसरा, Overdraft, जब SDF और WMA दोनों खत्म हो जाएँ। ये repo plus 2 प्रतिशत पर मिलता है, और इस पर limit है, लगातार 14 दिन, और हर quarter में कुछ दिनों की।
+Rates याद रखिए, WMA repo पर, Overdraft repo plus 2 पर, केंद्र और राज्य दोनों के लिए।
+
+और एक बड़ा trap. यहाँ वाला SDF है Special Drawing Facility, राज्यों के लिए। LAF वाला SDF है Standing Deposit Facility. और IMF वाला SDR है Special Drawing Rights. तीनों को mix मत करना।
+
+
+
+अब आखिरी हिस्सा, Transmission. RBI ने repo घटाया, पर क्या आपकी home loan की EMI घटी? कितनी जल्दी, और कितनी पूरी, repo का बदलाव बैंकों के deposit और lending rates तक पहुँचता है, इसी को कहते हैं transmission.
+इसके लिए समय समय पर अलग systems आए।
+1994 में PLR, यानी Prime Lending Rate.
+2003 में BPLR, यानी Benchmark Prime Lending Rate. ये opaque था, बैंक कई loans BPLR से नीचे देते थे।
+1 July 2010 को Base Rate, जो average cost of funds पर था, Deepak Mohanty group की सलाह पर।
+1 April 2016 को MCLR, यानी Marginal Cost of funds based Lending Rate. ये 2016 में पूछा गया। इसमें marginal cost of funds, CRR की negative carry, operating cost और tenor premium जुड़ते हैं। ये हर महीने review होता है।
+और 1 October 2019 को EBLR, यानी External Benchmark based Lending Rate. इसमें loan rate एक external benchmark से जुड़ता है, जैसे RBI का repo rate, या 3 महीने या 6 महीने की T bill yield, या FBIL का कोई और benchmark. ये नए floating rate retail loans, जैसे home, auto, personal loan, और MSME loans के लिए ज़रूरी है, और कम से कम हर 3 महीने में reset होता है।
+ज़्यादातर बैंकों ने repo rate को benchmark चुना, इसलिए transmission सबसे तेज़ हुआ।
+और transmission कमज़ोर क्यों रहता है? क्योंकि deposits fixed rate पर होते हैं, small savings की rates सरकार तय करती है, और बहुत से पुराने loans अब भी MCLR से जुड़े हैं।
+
+
+
+तो दोस्तों, Part 4 यहीं खत्म। अगले Part में हम समझेंगे money supply, यानी M0, M1, M3, और inflation को कैसे नापा जाता है। मिलते हैं Part 5 में।
+=== Part 5
+नमस्ते दोस्तों, Part 5 में स्वागत है। आज के दो topics हैं, money supply, और inflation को कैसे नापते हैं।
+
+
+
+पहले एक सवाल। देश में कितना पैसा है? जवाब इस पर depend करता है कि आप पैसा किसे मानते हैं। जेब में रखे नोट? Savings account? Fixed deposit? Post office का पैसा? इसीलिए RBI पैसे को अलग अलग measures में नापता है। एक प्याज़ की परतों की तरह सोचिए, अंदर से बाहर तक।
+
+1977 में RBI के Second Working Group ने चार measures दिए, M1, M2, M3, M4, और साथ में M0.
+
+M0, जिसे reserve money, base money, या high powered money कहते हैं। इसमें आते हैं, currency in circulation, यानी बाज़ार में घूम रहे नोट और सिक्के, plus बैंकों के RBI के पास deposits, plus RBI के पास other deposits.
+
+M1, जिसे narrow money कहते हैं। इसमें आते हैं, जनता के पास currency, plus बैंकों में demand deposits, plus RBI के पास other deposits. ये सबसे liquid है, यानी सबसे जल्दी खर्च हो सकने वाला पैसा।
+
+M2, यानी M1 plus post office savings banks में savings deposits.
+
+M3, जिसे broad money कहते हैं, ये सबसे ज़्यादा इस्तेमाल होता है। M3 बराबर M1 plus बैंकों में time deposits, यानी fixed deposits वगैरह। M3 को aggregate monetary resources भी कहते हैं।
+
+M4, यानी M3 plus post office savings organisation के सारे deposits, National Savings Certificates को छोड़कर। ये सबसे कम liquid है।
+
+Liquidity का क्रम याद रखिए, M1 सबसे ज़्यादा, फिर M2, फिर M3, फिर M4 सबसे कम।
+
+
+
+दो छोटी definitions. Other deposits with RBI मतलब, quasi government bodies, विदेशी central banks, और IMF या World Bank जैसी संस्थाओं के RBI के पास deposits. इसमें न बैंक आते हैं, न सरकार।
+और Currency with public मतलब, currency in circulation में से बैंकों के पास रखा cash घटा दो।
+
+
+
+फिर 1998 में Y V Reddy Working Group ने नए monetary aggregates दिए।
+NM0, वही जो M0 है, reserve money.
+NM1, जनता के पास currency, plus demand deposits, plus RBI के पास other deposits.
+NM2, यानी NM1 plus short term time deposits, जिनकी बची हुई maturity 1 साल तक हो, Certificates of Deposit समेत।
+NM3, यानी NM2 plus 1 साल से लंबे time deposits, plus non depository financial corporations से call और term borrowings.
+और liquidity aggregates, L1, L2, L3. L1 यानी NM3 plus post office savings banks के सारे deposits, NSC छोड़कर। L2 यानी L1 plus term lending और refinancing institutions के term deposits, term borrowings, और financial institutions के CDs. और L3 यानी L2 plus NBFCs के public deposits.
+RBI, M3 को हर पंद्रह दिन में publish करता है, और reserve money को हर हफ्ते, Weekly Statistical Supplement में।
+
+
+
+अब Money multiplier. ये बताता है कि RBI के एक rupee से banking system कितना पैसा बना देता है। Money multiplier बराबर M3 divided by M0. भारत में ये लगभग 5 से 5.5 है।
+CRR घटे, तो multiplier बढ़ता है, क्योंकि बैंक ज़्यादा उधार दे सकते हैं। और अगर लोग ज़्यादा cash अपने पास रखें, यानी currency deposit ratio बढ़े, तो multiplier घटता है।
+
+Reserve money के sources हैं, सरकार पर RBI के net claims, बैंकों पर claims, net foreign assets यानी forex, और सरकार की currency liabilities, minus net non monetary liabilities.
+और M3 के sources हैं, सरकार को net bank credit, commercial sector को bank credit, banking sector के net foreign exchange assets, और सरकार की currency liabilities, minus banking sector की net non monetary liabilities.
+
+
+
+अब दूसरा topic, Inflation, यानी महंगाई को कैसे नापते हैं। सोचिए आप हर महीने एक थैला लेकर बाज़ार जाते हैं, उसमें दूध, सब्ज़ी, किराया, बच्चों की फीस, सब कुछ है। उस थैले की कीमत पिछले साल से कितनी बढ़ी, वही inflation है। इस थैले को कहते हैं basket, और उसकी कीमत को index.
+
+भारत में मुख्य indices हैं,
+CPI, यानी Consumer Price Index, Combined, Rural और Urban. इसे NSO, यानी National Statistics Office, जो MoSPI के अंदर है, जारी करता है। नया base year है 2024, February 2026 से, पहले 2012 था। यही inflation targeting के लिए इस्तेमाल होता है, और हर महीने 12 तारीख को आता है।
+
+CPI IW, यानी industrial workers के लिए CPI. इसे Labour Bureau जारी करता है, जो Labour Ministry के तहत है। Base year 2016. ये केंद्र सरकार के कर्मचारियों के Dearness Allowance यानी DA के लिए इस्तेमाल होता है।
+
+CPI AL और CPI RL, यानी agricultural labourers और rural labourers के लिए। ये भी Labour Bureau, base 1986-87, और MGNREGA की मज़दूरी इसी से जुड़ती है।
+
+WPI, यानी Wholesale Price Index. इसे Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry जारी करता है। नया base 2022-23, 15 June 2026 से, पहले 2011-12 था। इसमें services नहीं होतीं, taxes नहीं होते। इसके साथ Producer Price Indices भी launch हुए।
+
+और GDP deflator, जिसे NSO निकालता है, GDP के नए base 2022-23 पर, February 2026 से। इसकी coverage सबसे बड़ी है, और ये quarterly आता है।
+
+
+
+अब नई CPI series, base 2024, के बारे में। ये February 2026 में आई।
+पहली release 12 February 2026 को, January 2026 के data के साथ, और inflation आई 2.75 प्रतिशत.
+इसके weights Household Consumption Expenditure Survey 2023-24 से लिए गए।
+सबसे बड़ा बदलाव, food and beverages का weight 45.86 प्रतिशत से घटकर लगभग 36.75 प्रतिशत हो गया, और services जैसे housing, health, education, transport और communication का weight बढ़ा।
+Basket में अब 358 items हैं, पहले 299 थे, और 12 divisions हैं, COICOP 2018 classification के हिसाब से।
+पुरानी और नई series को एक linking factor से जोड़ा गया, और base हर 5 साल में revise होगा।
+ये क्यों important है? Food का weight घटा, तो headline CPI कम उछलेगी, और इसका असर inflation target के review पर भी पड़ता है।
+
+
+
+अब CPI और WPI का फर्क।
+CPI, retail prices नापता है, यानी जो consumer देता है। WPI, wholesale prices नापता है, यानी bulk में पहली बिक्री पर।
+CPI में services शामिल हैं, WPI में नहीं।
+CPI में सबसे बड़ा weight food and beverages का है, WPI में manufactured products का, पुरानी series में लगभग 64 प्रतिशत.
+CPI, inflation targeting, DA और wages के लिए इस्तेमाल होता है। WPI, GDP deflator के inputs और escalation clauses के लिए।
+और RBI ने April 2014 में, Urjit Patel Committee के बाद, WPI से CPI को main inflation measure बनाया।
+
+
+
+कुछ और inflation concepts.
+Headline inflation, यानी पूरे CPI basket पर inflation.
+Core inflation, यानी CPI में से food और fuel निकाल दो, क्योंकि ये बहुत उछलते हैं। Core असली underlying trend दिखाता है। October 2026 में core inflation 4.5 प्रतिशत थी।
+GDP deflator, यानी nominal GDP divided by real GDP, गुणा 100. ये GDP की सारी goods and services कवर करता है, investment और exports समेत।
+Base effect, यानी पिछले साल की कीमत कम या ज़्यादा थी, इसलिए इस साल inflation ज़्यादा या कम दिखती है।
+Inflation expectations के लिए RBI का Inflation Expectations Survey of Households, यानी IESH, हर दो महीने में आता है।
+और SPF, यानी Survey of Professional Forecasters, जिसमें experts GDP और inflation का अनुमान देते हैं।
+
+
+
+तो दोस्तों, Part 5 खत्म। अगला Part आखिरी है। उसमें सुनेंगे inflation के types, Phillips curve, कुछ और high yield points, 2026 के current affairs, और last minute revision. मिलते हैं Part 6 में।
+=== Part 6
+नमस्ते दोस्तों, ये है Part 6, आखिरी हिस्सा। आज inflation के types, Phillips curve, कुछ और important points, 2026 के current affairs, और फिर पूरी chapter का fast revision.
+
+
+
+Inflation के अलग अलग नाम हैं, और exam में इनकी definitions पूछी जाती हैं। एक कहानी से समझते हैं। मान लीजिए एक समोसा पिछले साल 10 रुपये का था।
+
+अगर इस साल 11 का हो गया, तो ये Inflation है, यानी general price level में लगातार बढ़ोतरी।
+अब मान लीजिए inflation पिछले साल 6 प्रतिशत थी, और इस साल 4 प्रतिशत है। कीमतें अब भी बढ़ रही हैं, पर धीरे। इसे कहते हैं Disinflation, यानी inflation गिर रही है पर अभी भी positive है।
+अगर समोसा 10 से घटकर 9 का हो गया, यानी कीमतें सच में गिरीं, तो ये Deflation है, यानी negative inflation.
+Deflation या बहुत कम inflation के बाद, inflation को normal पर वापस लाने की policy को कहते हैं Reflation.
+Stagflation, ये बहुत important है, मतलब high inflation, साथ में रुकी हुई growth और high unemployment, तीनों एक साथ। जैसे 1970s के oil shocks में हुआ।
+Skewflation, जब सिर्फ कुछ चीज़ों में महंगाई हो, जैसे सिर्फ food में।
+Shrinkflation, जब कीमत वही रहे पर packet छोटा हो जाए। जैसे chips का packet 10 रुपये का ही, पर अंदर chips कम।
+Greedflation, जब companies के ज़्यादा profit margin की वजह से कीमतें बढ़ें।
+
+Speed के हिसाब से,
+Creeping inflation, हल्की, 3 प्रतिशत साल से कम।
+Walking या trotting, 3 से 10 प्रतिशत.
+Galloping या running, double digit, और तेज़ी से बढ़ती हुई।
+और Hyperinflation, जहाँ पैसा लगभग बेकार हो जाए। Cagan के हिसाब से, महीने में 50 प्रतिशत से ज़्यादा। उदाहरण, Germany 1923, Zimbabwe 2008, और Venezuela. ये 2016 में पूछा गया।
+
+वजह के हिसाब से,
+Demand pull, यानी बहुत ज़्यादा पैसा, बहुत कम सामान के पीछे भाग रहा है।
+Cost push, यानी input की कीमतें, जैसे तेल या मज़दूरी, बढ़ीं तो सामान महंगा हुआ। जैसे 2026 में West Asia conflict की वजह से तेल का झटका।
+Built in, या wage price spiral, जहाँ मज़दूरी और कीमतें एक दूसरे को ऊपर धकेलती हैं।
+Imported inflation, यानी imports महंगे होने से, या rupee कमज़ोर होने से।
+
+और आखिर में, अचानक inflation से किसे फायदा, किसे नुकसान? कर्ज़ लेने वाले को फायदा, कर्ज़ देने वाले को नुकसान। Fixed income वालों को नुकसान। और सरकार, जो सबसे बड़ी कर्ज़दार है, उसे फायदा।
+
+
+
+अब Phillips curve. 1958 में A W Phillips ने UK के data से दिखाया कि unemployment और wage inflation के बीच उल्टा रिश्ता है। Unemployment कम, तो inflation ज़्यादा।
+Short run में ये trade off होता है, यानी curve नीचे की ओर झुका होता है।
+पर long run में, Friedman और Phelps ने 1960s के आखिर में कहा, curve vertical होता है, natural rate of unemployment पर, जिसे NAIRU कहते हैं, यानी Non Accelerating Inflation Rate of Unemployment. मतलब long run में कोई permanent trade off नहीं।
+1970s की stagflation में, high inflation और high unemployment एक साथ थे, जिसने simple Phillips curve को तोड़ दिया।
+और flat Phillips curve का मतलब, economy में slack होने पर भी inflation ज़्यादा नहीं बदलती।
+
+कुछ related theories, एक एक line में।
+Quantity theory of money, Fisher की, M V बराबर P T. Output उतना ही, पैसा ज़्यादा, तो कीमतें ज़्यादा।
+Taylor rule, अगर inflation target से ऊपर है, या output potential से ऊपर है, तो policy rate बढ़ाओ।
+Neutral real interest rate, यानी r star, वो rate जो economy को न तेज़ करे, न धीमा।
+Real interest rate, लगभग nominal rate minus inflation, ये Fisher equation है।
+और Impossible trinity, यानी trilemma. कोई देश तीनों एक साथ नहीं रख सकता, fixed exchange rate, free capital flows, और independent monetary policy. तीन में से सिर्फ दो।
+
+
+
+अब कुछ और high yield points, जल्दी जल्दी।
+RBI का Monetary Policy Department, यानी MPD, MPC के लिए analysis तैयार करता है।
+Monetary Policy Report, साल में दो बार, April और October में, Section 45 Z M के तहत।
+Financial Stability Report, साल में दो बार, June और December में, FSDC sub committee की, MPC की नहीं।
+RBI है lender of last resort, यानी आखिरी सहारा।
+Deficit का monetisation, 1994 और 1997 के agreements से खत्म हुआ। FRBM Act 2003 ने RBI को primary market में G secs खरीदने से रोका, पर escape clauses के साथ, जो 2020 में इस्तेमाल हुए।
+Helicopter money, यानी सीधे पैसा छापकर सरकार या लोगों को देना, भारत में इस्तेमाल नहीं हुआ।
+Quantitative easing, यानी central bank का बड़े पैमाने पर assets खरीदना, जैसे US Fed, European Central Bank और Bank of Japan ने किया। भारत में इसके सबसे करीब था G SAP 2021.
+NDTL मतलब, demand liabilities, जैसे current account और savings का demand हिस्सा, plus time liabilities, जैसे fixed deposits और savings का time हिस्सा, minus कुछ inter bank items.
+Moral suasion, यानी RBI का बैंकों को meetings और letters से समझाना, एक qualitative tool.
+और April 2022 की MPC की baseline assumptions, normal monsoon, और crude oil, Indian basket, 100 dollars per barrel, और 2022-23 के लिए CPI projection 5.7 प्रतिशत. ये 2022 में पूछा गया।
+
+
+
+अब 2026 के current affairs, जो 2027 के exam में पूछे जा सकते हैं।
+एक, inflation target renew हुआ, 25 March 2026 को, 4 प्रतिशत plus minus 2, 2026 से 2031 तक, Section 45 Z A के तहत।
+दो, नए base years. CPI base 2024, February 2026 में। WPI base 2022-23, June 2026 में। और GDP base 2022-23, February 2026 में।
+तीन, rate cycle पलटा। February से August 2026 तक चार holds, फिर October में 25 का hike, फिर December में 50 का hike, repo 6 प्रतिशत.
+चार, stance neutral से calibrated tightening, October 2026 में।
+पाँच, वजह, West Asia conflict और Strait of Hormuz में रुकावट से तेल और energy का झटका, जिससे CPI, जो mid 2026 तक 4 से नीचे थी, October 2026 में 6.1 प्रतिशत हो गई।
+छह, CRR 3 प्रतिशत, यानी उसी level पर जो March 2020 की COVID cut के बाद था, और SLR 18 प्रतिशत.
+सात, MPC के members April 2025 से वही हैं, Malhotra, Poonam Gupta, Indranil Bhattacharyya, Ram Singh, Saugata Bhattacharya, और Nagesh Kumar.
+
+
+
+और अब, last minute revision. ध्यान से, एक एक line.
+
+Repo 6. SDF 5.75. MSF और Bank Rate 6.25. Reverse repo 3.35. CRR 3 प्रतिशत. SLR 18 प्रतिशत. ये December 2026 के हैं।
+
+Target 4 प्रतिशत CPI, band 2 से 6, सरकार RBI से सलाह करके हर 5 साल में तय करती है, Section 45 Z A. Current period, 1 April 2026 से 31 March 2031.
+
+Failure मतलब, average CPI लगातार 3 quarters तक 2 से 6 के बाहर, Section 45 Z N. अब तक सिर्फ एक बार, 2022 में।
+
+MPC, Section 45 Z B. 6 members, 3 RBI और 3 सरकार। Governor chair करते हैं और उनके पास casting vote. Quorum 4. साल में कम से कम 4 meetings, असल में 6. External members 4 साल, दोबारा नियुक्ति नहीं।
+
+Urjit Patel Committee 2014, CPI anchor, 4 plus minus 2, MPC का idea. Agreement February 2015. कानून May 2016. पहली MPC October 2016.
+
+2025 में cuts, February में 6.25, April में 6, June में 50 की cut से 5.5 और CRR 3 प्रतिशत, December में 5.25. कुल minus 125 basis points.
+
+2026 में, February, April, June, August hold. October में plus 25, 5.5, calibrated tightening. December में plus 50, 6 प्रतिशत, vote 5 और 1.
+
+SDF, 8 April 2022 से, floor, बिना collateral. MSF, May 2011 से, ceiling, SLR में से 2 प्रतिशत तक. LAF, June 2000. और WACR, operating target.
+
+CRR, Section 42 RBI Act, कोई floor ceiling नहीं। SLR, Section 24 BR Act, maximum 40 प्रतिशत.
+
+राज्य उधार लेते हैं Special Drawing Facility, WMA और Overdraft से। WMA repo पर, Overdraft repo plus 2 पर। WMA, Section 17, 5.
+
+M1 बराबर जनता के पास currency, plus demand deposits, plus RBI के पास other deposits. M3 बराबर M1 plus time deposits. M0 है reserve money. Multiplier बराबर M3 divided by M0.
+
+CPI base 2024, NSO. WPI base 2022-23, DPIIT. CPI IW base 2016, Labour Bureau.
+
+Core मतलब CPI minus food और fuel. Disinflation मतलब गिरती पर positive inflation. Stagflation मतलब high inflation plus low growth.
+
+MCLR, 1 April 2016. EBLR, 1 October 2019, repo या T bill से जुड़ा, 3 महीने में reset.
+
+और आखिरी trap. Credit rationing, moral suasion, और margin requirement, ये qualitative tools हैं। और Exchange rate, monetary policy का instrument नहीं है।
+
+
+
+बस दोस्तों, Chapter 2 पूरा हुआ। अब एक बार 50 PYQ वाली file solve कीजिए, और जो गलत हो, उसे इस audio में दोबारा सुनिए। All the best, आपका RBI Grade B selection पक्का है!
